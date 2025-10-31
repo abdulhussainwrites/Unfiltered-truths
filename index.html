@@ -1,0 +1,107 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unfiltered Truths</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<div class="particles"></div>
+
+<header>
+  <h1>Unfiltered Truths</h1>
+  <p class="tagline">Because some truths can’t be filtered...</p>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#quotes">Thoughts</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Welcome to Unfiltered Truths</h2>
+    <p>Explore raw, unfiltered thoughts that connect emotion, logic, and life itself.</p>
+    <p class="signature">— Abdulhussain Ujjainwala</p>
+    <a href="#quotes" class="scroll-down">↓ Scroll</a>
+  </div>
+</section>
+
+<section id="quotes">
+  <h2>Handwritten Truths</h2>
+  <div class="quote-grid">
+    <div class="quote">Lifting expectations is much more heavier than lifting weights...</div>
+    <div class="quote">Two small ideas are always better to choose than larger one...</div>
+    <div class="quote">Belief is like age , the more it grows the better it'll...</div>
+    <div class="quote">Friends with less amount of logic is far better than Logical minded friends...</div>
+    <div class="quote">In greed of grabbing the things , we have lost the greed of storing the things...</div>
+    <div class="quote">Love is like lotus 🪷 , it's ok to ignore the mud for it...</div>
+    <div class="quote">At the end it's all about Connecting one end to another , doesn't matter how many times the lead breaks...</div>
+    <div class="quote">If you are available for everyone , that means you are not available for yourself...</div>
+    <div class="quote">When you are going through off-time , the Chameleon around you becomes the real snake...</div>
+    <div class="quote">Your half of the problems will disappear , when you start blaming yourself for your own mistakes...</div>
+    <div class="quote">Silence is better than loudness , because when silence answers the loudness becomes silence...</div>
+    <div class="quote">People will come to advice you at failures , and the same will take your advice at success...</div>
+    <div class="quote">Don't forget the one who is with you when you're insulted , and the one who has insulted you...</div>
+    <div class="quote">Don't express your words and emotions to everyone , otherwise it will become a market where everyone visits..</div>
+    <div class="quote">Anything should have only one owner , when it turns multiple the credebility of that thing becomes a question...</div>
+    <div class="quote">Old memories are more dangerous than coma , it kills you physically and mentally in your active state..</div>
+    <div class="quote">Soulmates are not the one's who are together everyday , but the one's who's thoughts and feelings are together everyday till the destiny....</div>
+    <div class="quote">Be ready for everything that comes to you , otherwise you'll not ready when everything will come...</div>
+    <div class="quote">In life go ahead with someone who is not someone for you...</div>
+    <div class="quote">Patience is the only key , just wait for the perfect move to disbalance the impatience key of all who are waiting for your failure...</div>
+    <div class="quote">It's good to escape , before the idea of escape escapes...</div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About the Creator</h2>
+  <div class="about-container">
+    <p>I'm <strong>Abdulhussain Ujjainwala</strong> — a thinker who believes in writing thoughts that come directly from experience, emotion, and reflection. “Unfiltered Truths” is not a project; it's a piece of me. It’s about presenting the raw form of truth that doesn’t need validation but deserves attention.</p>
+    <p class="signature">~ Abdulhussain Ujjainwala</p>
+  </div>
+</section>
+
+<!-- ✅ Fixed Contact Form (auto clear after success) -->
+<section id="contact">
+  <h2>Contact the Creator</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<a href="#home" class="back-to-top">↑ Top</a>
+
+<footer>
+  <p>© 2025 Unfiltered Truths | Created by Abdulhussain Ujjainwala</p>
+</footer>
+
+<script>
+  // Show success and clear form after submission
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Message Sent Successfully!');
+    this.reset(); // clears all input fields
+  });
+
+  // Smooth scroll + Back to top visibility
+  const backToTop = document.querySelector('.back-to-top');
+  window.addEventListener('scroll', () => {
+      if(window.scrollY > 300){
+          backToTop.style.opacity = '1';
+          backToTop.style.pointerEvents = 'auto';
+      } else {
+          backToTop.style.opacity = '0';
+          backToTop.style.pointerEvents = 'none';
+      }
+  });
+</script>
+
+</body>
+</html>

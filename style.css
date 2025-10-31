@@ -1,0 +1,222 @@
+/* Base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(10, 10, 10, 0.9);
+  text-align: center;
+  padding: 15px 0;
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+}
+
+header h1 {
+  font-size: 28px;
+  color: gold;
+  margin-bottom: 5px;
+}
+
+header .tagline {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+/* Active link highlight using :target */
+section {
+  scroll-margin-top: 140px;
+  padding: 100px 20px;
+  min-height: 100vh;
+}
+
+#home:target ~ header nav a[href="#home"],
+#quotes:target ~ header nav a[href="#quotes"],
+#about:target ~ header nav a[href="#about"],
+#contact:target ~ header nav a[href="#contact"] {
+  color: gold;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(to bottom right, #141414, #1f1f1f);
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content h2 {
+  font-size: 32px;
+  color: gold;
+}
+
+.hero-content p {
+  color: #ddd;
+  margin: 10px 0;
+}
+
+.scroll-down {
+  display: inline-block;
+  margin-top: 20px;
+  color: gold;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.scroll-down:hover {
+  transform: translateY(5px);
+}
+
+/* Quotes Section */
+#quotes {
+  background: #111;
+  text-align: center;
+}
+
+#quotes h2 {
+  color: gold;
+  margin-bottom: 20px;
+}
+
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.quote {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.quote:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+/* About Section */
+#about {
+  background: #0d0d0d;
+  text-align: center;
+}
+
+#about h2 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.about-container {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.signature {
+  margin-top: 15px;
+  font-style: italic;
+  color: gold;
+}
+
+/* Contact Section */
+#contact {
+  background: #101010;
+  text-align: center;
+}
+
+#contact h2 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+input, textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: white;
+}
+
+button {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e0b300;
+}
+
+/* Back to Top */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0b0b0b;
+  color: #aaa;
+  font-size: 14px;
+}
